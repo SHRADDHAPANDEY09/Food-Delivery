@@ -1,4 +1,11 @@
+<<<<<<< HEAD
 # TOMATO - Food Ordering Website
+=======
+# Food-Delivery
+Designed and developed a responsive, full-stack food delivery application enabling users to browse restaurants, explore menus, place orders, and track deliveries in real time.  Frontend: Built with React.js, providing a fast, intuitive, and mobile-friendly user interface. Used Redux for state management to ensure seamless cart 
+
+foOMATO - Food Ordering Website
+>>>>>>> 025c61963412620d444a31385a61ac5fae1d39a5
 
 This repository hosts the source code for TOMATO, a dynamic food ordering website built with the MERN Stack. It offers a user-friendly platform for seamless online food ordering.
 
